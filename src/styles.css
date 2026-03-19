@@ -1,0 +1,313 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(73, 126, 255, 0.28), transparent 26%),
+    linear-gradient(180deg, #07111f 0%, #050816 100%);
+  color: #edf3ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: transparent;
+  color: #edf3ff;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.shell {
+  width: min(1400px, calc(100vw - 32px));
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: end;
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #8ea3ff;
+  font-size: 0.78rem;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 4vw, 4.3rem);
+  line-height: 0.95;
+  margin-bottom: 12px;
+}
+
+.lede {
+  max-width: 70ch;
+  color: #cfdbff;
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+
+.hero-card,
+.panel {
+  background: rgba(9, 15, 34, 0.76);
+  border: 1px solid rgba(136, 163, 255, 0.18);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(16px);
+}
+
+.hero-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 16px;
+  max-width: 360px;
+  border-radius: 24px;
+}
+
+.pill {
+  border-radius: 999px;
+  padding: 8px 12px;
+  background: rgba(133, 160, 255, 0.12);
+  color: #dbe6ff;
+  border: 1px solid rgba(133, 160, 255, 0.16);
+  font-size: 0.92rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.02fr 1.4fr;
+  gap: 20px;
+}
+
+.panel {
+  border-radius: 28px;
+  padding: 22px;
+}
+
+.controls-panel,
+.architecture-panel,
+.blueprint-panel {
+  align-self: start;
+}
+
+.control-list {
+  display: grid;
+  gap: 16px;
+}
+
+label span,
+.metrics span,
+.bar-row span,
+figcaption {
+  color: #b9c8f2;
+}
+
+label {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px 12px;
+  align-items: center;
+}
+
+label input {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+output {
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+
+.button-row {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+button {
+  border: none;
+  border-radius: 14px;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #7a91ff 0%, #4b66f6 100%);
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(75, 102, 246, 0.35);
+}
+
+button.secondary {
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.spec-card {
+  border-radius: 20px;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.spec-card ul {
+  padding-left: 18px;
+  margin-bottom: 0;
+  line-height: 1.5;
+  color: #d6e0fb;
+}
+
+.viewer-panel {
+  grid-row: span 2;
+}
+
+.viewer-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: start;
+  margin-bottom: 16px;
+}
+
+.viewer-header p {
+  color: #ced9f4;
+  line-height: 1.5;
+  max-width: 64ch;
+}
+
+.resolution-tag {
+  border-radius: 999px;
+  padding: 10px 14px;
+  background: rgba(255,255,255,0.06);
+  color: #f7f9ff;
+  white-space: nowrap;
+}
+
+.canvas-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.sample-frame {
+  margin: 0;
+}
+
+.sample-frame canvas {
+  width: 100%;
+  aspect-ratio: 1;
+  display: block;
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  background: #09111d;
+}
+
+.sample-frame figcaption {
+  margin-top: 10px;
+  font-size: 0.84rem;
+}
+
+.bars {
+  display: grid;
+  gap: 16px;
+}
+
+.bar-row > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.bar-track {
+  height: 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #7b8eff 0%, #77e5ff 100%);
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.metrics article,
+.blueprint article {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 18px;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.metrics strong,
+.blueprint p {
+  display: block;
+  margin-top: 8px;
+  line-height: 1.55;
+  color: #f2f6ff;
+}
+
+.blueprint {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .viewer-panel {
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 720px) {
+  .shell {
+    width: min(100vw - 20px, 1400px);
+    padding-top: 20px;
+  }
+
+  .hero,
+  .viewer-header,
+  .metrics,
+  .blueprint,
+  .canvas-grid {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .button-row {
+    flex-direction: column;
+  }
+}
